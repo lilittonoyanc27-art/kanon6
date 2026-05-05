@@ -4,8 +4,8 @@
  */
 
 import React, { useState } from 'react';
-import Dashboard from './components/Dashboard';
-import ExerciseView from './components/ExerciseView';
+import Dashboard from './Dashboard';
+import ExerciseView from './ExerciseView';
 import { Lesson } from './types';
 import { Sparkles } from 'lucide-react';
 
